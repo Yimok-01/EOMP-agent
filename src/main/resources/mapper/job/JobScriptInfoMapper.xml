@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.kinton.system.job.mapper.JobScriptInfoMapper">
+
+    <resultMap type="com.kinton.system.job.domain.JobScriptInfo" id="JobScriptInfoResult">
+        <id property="scriptId" column="script_id"/>
+        <result property="scriptName" column="script_name"/>
+        <result property="scriptType" column="script_type"/>
+        <result property="description" column="description"/>
+        <result property="currentVersion" column="current_version"/>
+        <result property="scriptContent" column="script_content"/>
+        <result property="paramsDefine" column="params_define"/>
+        <result property="timeoutSeconds" column="timeout_seconds"/>
+        <result property="isHighRisk" column="is_high_risk"/>
+        <result property="riskCommands" column="risk_commands"/>
+        <result property="auditStatus" column="audit_status"/>
+        <result property="status" column="status"/>
+        <result property="delFlag" column="del_flag"/>
+        <result property="createBy" column="create_by"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateBy" column="update_by"/>
+        <result property="updateTime" column="update_time"/>
+        <result property="remark" column="remark"/>
+    </resultMap>
+
+</mapper>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.kinton.system.job.mapper.JobExecutionMapper">
+
+    <resultMap type="com.kinton.system.job.domain.JobExecution" id="JobExecutionResult">
+        <id property="execId" column="exec_id"/>
+        <result property="scriptId" column="script_id"/>
+        <result property="scriptName" column="script_name"/>
+        <result property="scriptVersion" column="script_version"/>
+        <result property="execType" column="exec_type"/>
+        <result property="execParams" column="exec_params"/>
+        <result property="totalHosts" column="total_hosts"/>
+        <result property="successHosts" column="success_hosts"/>
+        <result property="failedHosts" column="failed_hosts"/>
+        <result property="execStatus" column="exec_status"/>
+        <result property="startTime" column="start_time"/>
+        <result property="endTime" column="end_time"/>
+        <result property="durationMs" column="duration_ms"/>
+        <result property="triggerSource" column="trigger_source"/>
+        <result property="createBy" column="create_by"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateBy" column="update_by"/>
+        <result property="updateTime" column="update_time"/>
+        <result property="remark" column="remark"/>
+    </resultMap>
+
+</mapper>
