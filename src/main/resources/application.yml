@@ -71,7 +71,7 @@ spring:
     # 数据库索引
     database: 5
     # 密码
-    password: 252525
+    password: ${REDIS_PASSWORD}
     # 连接超时时间
     timeout: 10s
     lettuce:
@@ -157,7 +157,7 @@ xss:
 jumpserver:
   api:
     url: http://192.168.100.128/api/v1  # 你的 JumpServer 地址
-    token: 27913f361ac68c3b9c66f2503f260740f6e13cde
+    token: ${JUMPSERVER_TOKEN}
   default:
 
 
@@ -182,24 +182,24 @@ xxl:
       appname: operationsMaintenance-dev  # 执行器名称（需与调度中心配置一致）
       ip:    # 留空自动获取
       port: 2323  # 执行器端口
-    access-token: fe248e578f79ae72a2acb15bd13fc956 # 调度中心令牌（需与调度中心配置一致）
+    access-token: ${XXL_ACCESS_TOKEN} # 调度中心令牌（需与调度中心配置一致）
     log-path: /data/applogs/xxl-job/jobhandler  # 日志路径
     log-retention-days: 30  # 日志保留天数
     admin-username: admin   # XXL-Job 调度中心登录用户名
-    admin-password: 123456  # XXL-Job 调度中心登录密码
+    admin-password: ${XXL_ADMIN_PASSWORD}  # XXL-Job 调度中心登录密码
 
 # SSH连接配置（供文件监控等服务使用）
 ssh:
   host: 192.168.20.215
   port: 22
   user: yunyiran
-  password: yyr_2026
+  password: ${SSH_PASSWORD}
   os-type: Windows
 
 # 资产账户AES加密密钥（必须16位，生产环境务必修改）
 asset:
   account:
-    aes-key: kinton!@#2026!!!
+    aes-key: ${AES_KEY}
 
 #服务端 API 基础地址
 agent:

@@ -40,3 +40,6 @@ build/
 .idea/
 *.iml
 target/
+
+# Local config overrides
+application-local.yml
